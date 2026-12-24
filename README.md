@@ -1,5 +1,7 @@
 # VLC Lite for Windows — lightweight VLC for small-storage PCs
 
+
+![VLC Lite for Windows](docs/cover.png)
 **The normal VLC player, stripped to the essentials: about 72 MB installed instead of
 about 192 MB.** Built for machines like a Dell Chromebook 3100 running Windows 11 on
 16 GB of storage, where full VLC simply does not fit.
